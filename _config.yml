@@ -1,0 +1,10 @@
+# 网站标题
+title: 我的MD文档站
+# 仓库名，固定填这个
+baseurl: "/static-webpage"
+# 你的github用户名
+url: "https://xiaoxiaohuahua.github.io"
+# 自带简洁主题，开箱即用
+theme: minima
+# 开启代码高亮、目录
+markdown: kramdown
